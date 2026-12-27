@@ -1,0 +1,683 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salon Cazen, Hair Salon Colouring &amp; Cutting Semarang (Konsep Demo)</title>
+<meta name="description" content="Konsep website Salon Cazen, hair salon di Jl. Gajah Raya, Semarang. Fokus pada colouring dan cutting. Halaman demo oleh Kresna Studio, bukan situs resmi.">
+<meta name="theme-color" content="#F4EEE5">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Salon Cazen, Hair Salon Colouring &amp; Cutting Semarang (Konsep Demo)">
+<meta property="og:description" content="Colouring dan cutting di Jl. Gajah Raya, Semarang. Halaman konsep demo oleh Kresna Studio, bukan situs resmi.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<style>
+@font-face{font-family:"Bodoni Moda";font-style:normal;font-weight:400 700;font-display:swap;src:url("assets/fonts/bodonimoda-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face{font-family:"Bodoni Moda";font-style:italic;font-weight:400 700;font-display:swap;src:url("assets/fonts/bodonimoda-italic.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:400 700;font-display:swap;src:url("assets/fonts/manrope-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+
+:root{
+  --ink:#1B1310;--ink-deep:#120C0A;--cream:#F4EEE5;--paper:#FBF8F2;--sand:#E9DCCD;--blush:#E7D2C0;
+  --copper:#B8532B;--copper-deep:#8A3A1C;--honey:#D9A05B;--apricot:#E0A265;
+  --body:#3A2E27;--muted:#6A5A4E;--on-dark:#E9DFD3;--muted-dark:#B9A898;
+  --line:rgba(27,19,16,.16);--line-dark:rgba(244,238,229,.16);
+  --serif:"Bodoni Moda","Didot","Bodoni MT",Georgia,serif;
+  --sans:"Manrope",-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --wrap:1240px;--gutter:clamp(20px,4vw,56px);--sect:clamp(72px,9vw,122px);
+}
+*,*::before,*::after{box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;}
+html.lb-open{overflow:hidden;}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-weight:400;font-size:1rem;line-height:1.65;-webkit-font-smoothing:antialiased;}
+img{display:block;max-width:100%;height:auto;}
+h1,h2,h3,p,figure,blockquote,ul,ol,dl,dd{margin:0;}
+ul,ol{padding:0;list-style:none;}
+a{color:inherit;}
+button{font:inherit;color:inherit;cursor:pointer;}
+em{font-style:italic;}
+::selection{background:var(--copper);color:#FFF8F0;}
+:focus-visible{outline:3px solid var(--copper);outline-offset:3px;border-radius:4px;}
+.kontak :focus-visible,.site-foot :focus-visible,.lightbox :focus-visible{outline-color:var(--honey);}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:var(--gutter);}
+.skip{position:absolute;left:12px;top:-120px;z-index:200;background:var(--ink);color:var(--cream);padding:12px 18px;text-decoration:none;font-weight:700;border-radius:8px;}
+.skip:focus{top:12px;}
+section[id]{scroll-margin-top:12px;}
+
+/* demo bar */
+.demo-bar{background:var(--honey);color:var(--ink);font-size:.78rem;font-weight:600;line-height:1.55;padding:10px 16px;text-align:center;}
+.demo-bar strong{display:inline-block;font-size:.64rem;font-weight:700;letter-spacing:.14em;border:1.5px solid var(--ink);border-radius:999px;padding:1px 8px;margin-right:5px;vertical-align:1.5px;}
+
+/* header */
+.site-head{padding-block:16px;border-bottom:1px solid var(--line);}
+.site-head__in{display:flex;align-items:center;justify-content:space-between;gap:14px;}
+.brand{display:inline-flex;align-items:center;gap:10px;min-height:48px;text-decoration:none;color:var(--ink);}
+.brand__mark{width:40px;height:40px;flex:none;}
+.brand__lockup{display:grid;gap:1px;}
+.brand__name{font-family:var(--serif);font-weight:600;font-size:1.42rem;line-height:1.05;letter-spacing:.005em;white-space:nowrap;}
+.brand__sub{font-size:.6rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--copper-deep);white-space:nowrap;}
+.nav{display:flex;align-items:center;gap:clamp(14px,2.1vw,28px);}
+.nav a{display:inline-flex;align-items:center;min-height:44px;font-size:.86rem;font-weight:600;text-decoration:none;color:var(--ink);transition:color .2s;}
+.nav a:hover{color:var(--copper-deep);}
+.nav .nav__cta{background:var(--ink);color:#FFF8F0;padding:0 22px;border-radius:999px;font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;transition:background-color .2s,transform .18s;}
+.nav .nav__cta:hover{background:var(--copper);color:#FFF8F0;transform:translateY(-2px);}
+.menu-btn{display:none;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border:1.5px solid var(--ink);border-radius:999px;background:none;color:var(--ink);font-weight:700;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;}
+.menu-btn:hover{background:var(--ink);color:var(--cream);}
+
+/* shared type */
+.kicker{display:flex;align-items:center;gap:10px;font-size:.72rem;font-weight:700;letter-spacing:.17em;text-transform:uppercase;color:var(--copper-deep);margin-bottom:18px;line-height:1.5;}
+.kicker::before{content:"";width:24px;height:1.5px;background:var(--copper);flex:none;}
+.kicker--dark{color:var(--honey);}
+.kicker--dark::before{background:var(--honey);}
+h2{font-family:var(--serif);font-weight:500;font-size:clamp(2.1rem,4.1vw,3.55rem);line-height:1.02;letter-spacing:-.017em;color:var(--ink);text-wrap:balance;}
+h2 em{color:var(--copper);}
+.sec-head{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:20px 48px;align-items:end;}
+.sec-head__note{max-width:38ch;justify-self:end;padding-bottom:6px;font-size:.88rem;line-height:1.68;color:var(--muted);}
+.sec-head__note a{color:var(--copper-deep);font-weight:600;text-decoration:underline;text-underline-offset:3px;}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border:1.5px solid transparent;border-radius:999px;font-family:var(--sans);font-weight:700;font-size:.74rem;letter-spacing:.09em;text-transform:uppercase;text-decoration:none;text-align:center;transition:transform .18s cubic-bezier(.2,.7,.2,1),background-color .2s,color .2s,border-color .2s,box-shadow .18s;}
+.btn--ink{background:var(--ink);border-color:var(--ink);color:#FFF8F0;}
+.btn--ink:hover{background:var(--copper);border-color:var(--copper);color:#FFF8F0;transform:translateY(-2px);box-shadow:0 8px 0 rgba(27,19,16,.1);}
+.btn--line{background:transparent;border-color:var(--ink);color:var(--ink);}
+.btn--line:hover{background:var(--ink);color:var(--cream);transform:translateY(-2px);}
+.btn:active{transform:translateY(0);box-shadow:none;}
+.btn--full{width:100%;}
+
+/* hero */
+.hero{position:relative;padding-block:clamp(26px,4vw,54px) clamp(62px,7vw,104px);background:radial-gradient(58% 62% at 86% 8%,rgba(217,160,91,.22),rgba(217,160,91,0) 70%);}
+.hero__grid{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);gap:clamp(34px,5vw,80px);align-items:center;}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.55rem,5.4vw + .4rem,5.05rem);line-height:.97;letter-spacing:-.024em;color:var(--ink);text-wrap:balance;}
+.hero h1 em{color:var(--copper);}
+.hero__lead{margin-top:24px;max-width:47ch;color:var(--body);font-size:clamp(1rem,1.1vw,1.06rem);line-height:1.72;}
+.hero__actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px;}
+.hero__facts{display:flex;flex-wrap:wrap;gap:6px 32px;margin-top:30px;padding-top:18px;border-top:1px solid var(--line);}
+.hero__facts li{display:grid;gap:0;align-content:start;}
+.hero__facts strong{font-size:.62rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);line-height:1.6;}
+.hero__facts span{font-size:.92rem;color:var(--ink);line-height:1.5;}
+.hero__facts a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-decoration-color:rgba(184,83,43,.5);text-underline-offset:4px;}
+.hero__facts a:hover{color:var(--copper-deep);text-decoration-color:var(--copper-deep);}
+.hero__media{position:relative;width:100%;max-width:500px;justify-self:end;}
+.hero__media::before{content:"";position:absolute;inset:16px -14px -14px 16px;border:1.5px solid var(--ink);border-radius:8px;z-index:0;}
+.hero__figure{position:relative;z-index:1;margin:0;aspect-ratio:4/5;border-radius:8px;overflow:hidden;background:var(--sand);box-shadow:0 36px 60px -36px rgba(27,19,16,.5);}
+.hero__figure img{width:100%;height:100%;object-fit:cover;object-position:50% 28%;transition:transform 1.1s cubic-bezier(.2,.7,.2,1);}
+.hero__media:hover .hero__figure img{transform:scale(1.03);}
+.hero__plate{position:absolute;left:14px;right:14px;bottom:14px;display:grid;gap:1px;background:rgba(251,248,242,.96);color:var(--ink);border-radius:6px;padding:11px 16px 12px;box-shadow:0 12px 28px -18px rgba(27,19,16,.6);}
+.hero__plate-kicker{font-size:.64rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--copper-deep);}
+.hero__plate-title{font-family:var(--serif);font-style:italic;font-weight:500;font-size:1.3rem;line-height:1.15;}
+.hero__tones{position:relative;z-index:1;display:flex;gap:4px;margin-top:22px;width:calc(100% - 14px);}
+.hero__tones i{flex:1;height:6px;border-radius:2px;}
+@keyframes rise{from{opacity:0;transform:translateY(18px);}to{opacity:1;transform:none;}}
+.hero__copy{animation:rise .8s cubic-bezier(.2,.7,.2,1) both;}
+.hero__media{animation:rise .9s .1s cubic-bezier(.2,.7,.2,1) both;}
+
+/* ticker */
+.ticker{background:var(--ink);color:var(--cream);overflow:hidden;padding-block:15px;}
+.ticker__track{display:flex;width:max-content;animation:marquee 38s linear infinite;}
+.ticker__list{display:flex;align-items:center;white-space:nowrap;font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(1.1rem,1.55vw,1.32rem);line-height:1.25;letter-spacing:.005em;}
+.ticker__list li{display:inline-flex;align-items:center;}
+.ticker__list li::after{content:"";width:6px;height:6px;background:var(--honey);transform:rotate(45deg);margin:0 clamp(18px,2.4vw,30px);flex:none;}
+@keyframes marquee{to{transform:translateX(-50%);}}
+
+/* layanan */
+.layanan{background:var(--paper);padding-block:var(--sect);}
+.svc-list{margin-top:clamp(40px,5vw,64px);display:grid;gap:clamp(52px,6.5vw,92px);}
+.svc{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);gap:clamp(28px,5vw,76px);align-items:center;}
+.svc--flip{grid-template-columns:minmax(0,1.14fr) minmax(0,.86fr);}
+.svc--flip .svc__media{order:2;}
+.svc--flip .svc__body{order:1;}
+.svc__media{margin:0;max-width:420px;justify-self:start;}
+.svc--flip .svc__media{justify-self:end;}
+.svc__media img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:8px;background:var(--sand);}
+.svc__cap{margin-top:11px;font-size:.76rem;line-height:1.55;color:var(--muted);}
+.svc__num{display:inline-flex;align-items:center;gap:11px;font-family:var(--serif);font-style:italic;font-weight:500;font-size:1.05rem;line-height:1;color:var(--copper-deep);margin-bottom:16px;}
+.svc__num::before{content:"";width:26px;height:1.5px;background:var(--copper);}
+.svc h3{font-family:var(--serif);font-weight:500;font-size:clamp(2.5rem,4.6vw,4rem);line-height:1;letter-spacing:-.018em;color:var(--ink);margin-bottom:16px;}
+.svc__body p{max-width:47ch;color:var(--body);font-size:1.01rem;line-height:1.72;}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;}
+.chips li{border:1.5px solid rgba(27,19,16,.24);border-radius:999px;padding:7px 14px;font-size:.74rem;font-weight:600;line-height:1.35;color:var(--ink);letter-spacing:.01em;}
+
+/* quote band */
+.quote{background:var(--blush);padding-block:clamp(62px,8vw,108px);}
+.quote__grid{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr);gap:clamp(30px,5vw,76px);align-items:end;}
+.quote .kicker{color:var(--copper-deep);}
+.quote .kicker::before{background:var(--copper-deep);}
+.quote__text{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(2.35rem,5.3vw,4.7rem);line-height:.98;letter-spacing:-.022em;color:var(--ink);text-wrap:balance;}
+.quote__src{margin-top:20px;font-size:.82rem;color:#4A372B;}
+.quote__src a{color:var(--copper-deep);font-weight:600;text-decoration:underline;text-underline-offset:3px;}
+.quote__side p{color:#3A2B22;font-size:.99rem;line-height:1.72;}
+.tones{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin-top:28px;}
+.tone i{display:block;height:56px;border-radius:5px 5px 2px 2px;border:1px solid rgba(27,19,16,.12);}
+.tone span{display:block;margin-top:7px;font-size:.62rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#3A2B22;line-height:1.3;}
+
+/* hasil */
+.hasil{padding-block:var(--sect);}
+.masonry{column-count:3;column-gap:16px;margin-top:clamp(34px,4.5vw,52px);}
+.tile{display:block;width:100%;margin:0 0 20px;padding:0;border:0;background:none;text-align:left;break-inside:avoid;color:inherit;}
+.tile__frame{position:relative;display:block;overflow:hidden;border-radius:8px;background:var(--sand);}
+.tile__frame img{display:block;width:100%;height:auto;transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .3s;}
+.tile__tag{position:absolute;left:10px;top:10px;display:inline-block;background:rgba(251,248,242,.95);color:var(--ink);font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;line-height:1.2;padding:6px 10px;border-radius:999px;}
+.tile__title{display:block;margin-top:10px;font-size:.86rem;font-weight:600;line-height:1.45;color:var(--ink);}
+.tile:hover .tile__frame img{transform:scale(1.035);}
+.tile:hover .tile__frame{box-shadow:0 18px 30px -22px rgba(27,19,16,.55);}
+.tile:focus-visible{outline-offset:5px;}
+
+/* kontak */
+.kontak{background:var(--ink);color:var(--on-dark);padding-block:clamp(72px,9vw,118px);}
+.kontak__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(38px,6vw,86px);align-items:start;}
+.kontak h2{color:var(--cream);}
+.kontak h2 em{color:var(--apricot);}
+.kontak__lead{margin-top:18px;max-width:50ch;color:#CFC1B2;font-size:1rem;line-height:1.72;}
+.steps{margin-top:26px;border-top:1px solid var(--line-dark);}
+.steps li{display:grid;grid-template-columns:38px minmax(0,1fr);gap:10px;align-items:start;padding:14px 0;border-bottom:1px solid var(--line-dark);}
+.steps span{font-family:var(--serif);font-style:italic;font-weight:500;font-size:1.05rem;line-height:1.5;color:var(--honey);}
+.steps p{font-size:.93rem;line-height:1.62;color:var(--on-dark);}
+.contact-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;margin-top:30px;}
+.contact-list div{padding:13px 0 10px;border-top:1px solid var(--line-dark);}
+.contact-list dt{font-size:.64rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--honey);line-height:1.6;}
+.contact-list dd{font-size:.98rem;line-height:1.5;color:var(--cream);overflow-wrap:anywhere;}
+.contact-list a{display:inline-flex;align-items:center;min-height:44px;color:var(--cream);text-decoration:underline;text-decoration-color:rgba(217,160,91,.55);text-underline-offset:4px;}
+.contact-list a:hover{color:var(--honey);}
+
+.form{background:var(--paper);color:var(--ink);border-radius:10px;padding:clamp(22px,3.2vw,38px);box-shadow:0 34px 70px -34px rgba(0,0,0,.65);}
+.form h3{font-family:var(--serif);font-weight:500;font-size:clamp(1.7rem,2.7vw,2.15rem);line-height:1.06;letter-spacing:-.012em;}
+.form__sub{margin-top:9px;margin-bottom:22px;max-width:44ch;font-size:.88rem;line-height:1.62;color:var(--muted);}
+.field{display:grid;gap:6px;min-width:0;margin-bottom:14px;}
+.field label{font-size:.68rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:#4A3A2F;line-height:1.5;}
+.field input,.field select,.field textarea{width:100%;min-width:0;max-width:100%;font-family:var(--sans);font-size:.95rem;color:var(--ink);background:#FFFDF9;border:1.5px solid rgba(27,19,16,.5);border-radius:6px;min-height:48px;padding:10px 13px;line-height:1.4;}
+.field textarea{min-height:106px;resize:vertical;display:block;}
+.field input::placeholder,.field textarea::placeholder{color:#7A6A5D;opacity:1;}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--copper);box-shadow:0 0 0 3px rgba(184,83,43,.16);outline:none;}
+.field-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;}
+.form__help{margin-top:13px;font-size:.8rem;line-height:1.6;color:var(--muted);}
+.status{margin-top:16px;padding:14px 16px;border-left:3px solid var(--copper);background:#F2E7DA;border-radius:0 6px 6px 0;}
+.status p{font-size:.88rem;line-height:1.62;color:#33251D;}
+.status__actions{display:flex;flex-wrap:wrap;gap:2px 20px;margin-top:8px;}
+.linkbtn{display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;background:none;color:var(--copper-deep);font-family:var(--sans);font-weight:700;font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;text-decoration:underline;text-underline-offset:4px;}
+.linkbtn:hover{color:var(--ink);}
+
+/* footer */
+.site-foot{background:var(--ink-deep);color:var(--on-dark);padding-block:52px 30px;}
+.foot__top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px 28px;padding-bottom:24px;border-bottom:1px solid var(--line-dark);}
+.foot-brand{display:inline-flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;color:var(--cream);}
+.foot-brand svg{width:34px;height:34px;flex:none;}
+.foot-brand span{font-family:var(--serif);font-weight:600;font-size:1.32rem;line-height:1;}
+.foot-nav{display:flex;flex-wrap:wrap;gap:4px 24px;}
+.foot-nav a{display:inline-flex;align-items:center;min-height:44px;font-size:.84rem;font-weight:600;text-decoration:none;color:var(--on-dark);}
+.foot-nav a:hover{color:var(--honey);}
+.foot__disclaimer{margin-top:26px;font-size:1rem;font-weight:700;line-height:1.5;color:var(--honey);}
+.foot__legal{display:grid;gap:10px;margin-top:12px;max-width:82ch;font-size:.84rem;line-height:1.68;color:var(--muted-dark);}
+.foot__copy{margin-top:26px;font-size:.8rem;color:#9C8B7C;}
+
+/* mobile menu */
+.mobile-menu{width:100%;max-width:100%;height:100%;max-height:100%;margin:0;padding:0;border:0;background:var(--cream);color:var(--ink);}
+.mobile-menu[open]{display:flex;flex-direction:column;}
+.mm-top{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px var(--gutter);border-bottom:1px solid var(--line);}
+.mm-brand{display:inline-flex;align-items:center;gap:10px;font-family:var(--serif);font-weight:600;font-size:1.32rem;line-height:1;}
+.mm-brand svg{width:36px;height:36px;flex:none;}
+.mm-close{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1.5px solid var(--ink);border-radius:999px;background:none;font-weight:700;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;}
+.mm-close:hover{background:var(--ink);color:var(--cream);}
+.mm-nav{display:flex;flex-direction:column;padding:10px var(--gutter) 0;}
+.mm-nav a{display:flex;align-items:baseline;gap:14px;min-height:62px;padding:14px 0;border-bottom:1px solid var(--line);font-family:var(--serif);font-weight:500;font-size:2rem;line-height:1.1;letter-spacing:-.01em;text-decoration:none;color:var(--ink);}
+.mm-nav a span{font-family:var(--sans);font-size:.62rem;font-weight:700;letter-spacing:.14em;color:var(--copper-deep);}
+.mm-nav a:hover{color:var(--copper-deep);}
+.mm-foot{margin-top:auto;padding:24px var(--gutter) 28px;display:grid;gap:4px;font-size:.86rem;color:var(--muted);}
+.mm-foot a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere;}
+.mm-foot .mm-cta{display:inline-flex;justify-content:center;align-items:center;min-height:50px;margin-top:10px;background:var(--ink);color:#FFF8F0;border-radius:999px;font-size:.74rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;text-decoration:none;}
+
+/* lightbox */
+.lightbox{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;margin:0;padding:clamp(12px,2.2vw,24px);border:0;background:rgba(14,9,7,.95);color:var(--cream);overflow:auto;}
+.lightbox[open]{display:flex;}
+.lb__inner{margin:auto;width:100%;max-width:960px;display:grid;gap:12px;}
+.lb__bar{display:flex;align-items:center;justify-content:space-between;gap:12px;}
+.lb__count{font-size:.68rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--honey);}
+.lb__close,.lb__btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border:1.5px solid rgba(244,238,229,.4);border-radius:999px;background:none;color:var(--cream);font-family:var(--sans);font-weight:700;font-size:.68rem;letter-spacing:.09em;text-transform:uppercase;}
+.lb__close:hover,.lb__btn:hover{background:var(--cream);color:var(--ink);border-color:var(--cream);}
+.lb__figure{display:grid;gap:12px;justify-items:center;}
+.lb__figure img{display:block;max-width:100%;max-height:68dvh;width:auto;height:auto;border-radius:6px;background:#241914;}
+.lb__cap{max-width:60ch;text-align:center;font-size:.9rem;line-height:1.6;color:var(--on-dark);}
+.lb__src{display:block;margin-top:4px;font-size:.66rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--honey);}
+.lb__nav{display:flex;align-items:center;justify-content:center;gap:16px;}
+
+/* responsive */
+@media (max-width:900px){
+  .nav{display:none;}
+  .menu-btn{display:inline-flex;}
+  .hero__grid{grid-template-columns:minmax(0,1fr);gap:44px;}
+  .hero__media{max-width:520px;justify-self:start;}
+  .quote__grid,.kontak__grid{grid-template-columns:minmax(0,1fr);}
+  .sec-head{grid-template-columns:minmax(0,1fr);gap:16px;}
+  .sec-head__note{justify-self:start;padding-bottom:0;max-width:52ch;}
+  .contact-list{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .masonry{column-count:2;column-gap:14px;}
+  .quote__side{max-width:560px;}
+}
+@media (max-width:760px){
+  .svc,.svc--flip{grid-template-columns:minmax(0,1fr);gap:24px;}
+  .svc__media,.svc--flip .svc__media{order:0;justify-self:stretch;max-width:100%;}
+  .svc--flip .svc__body{order:1;}
+  .svc__media img{max-height:520px;}
+}
+@media (max-width:560px){
+  .brand__name{font-size:1.28rem;}
+  .hero h1{letter-spacing:-.02em;}
+  .hero__media::before{inset:12px -10px -10px 12px;}
+  .hero__tones{width:calc(100% - 10px);}
+  .hero__plate{padding:10px 13px 11px;left:10px;right:10px;bottom:10px;}
+  .hero__plate-title{font-size:1.14rem;}
+  .sec-head__note{max-width:100%;}
+  .field-row{grid-template-columns:minmax(0,1fr);gap:0;}
+  .contact-list{grid-template-columns:minmax(0,1fr);}
+  .masonry{column-gap:12px;}
+  .tile{margin-bottom:18px;}
+  .tile__title{font-size:.8rem;}
+  .tile__tag{left:8px;top:8px;font-size:.58rem;padding:5px 8px;}
+  .mm-nav a{font-size:1.75rem;}
+  .lb__nav{gap:10px;}
+  .lb__close,.lb__btn{padding:0 14px;}
+}
+@media (max-width:360px){
+  .masonry{column-count:1;}
+  .hero__actions .btn{flex:1 1 100%;}
+}
+@media (max-width:340px){
+  .brand__mark{width:36px;height:36px;}
+  .brand__name{font-size:1.16rem;}
+  .brand__sub{letter-spacing:.16em;}
+  .menu-btn{padding:0 13px;}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto;}
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;}
+  .ticker__track{animation:none;}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Langsung ke konten</a>
+<div class="demo-bar" role="note"><strong>DEMO</strong> Konsep website dari Kresna Studio, bukan situs resmi Salon Cazen.</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="mark" viewBox="0 0 64 64">
+    <rect width="64" height="64" rx="15" fill="#1B1310"/>
+    <path d="M43.5 21.5a16.5 16.5 0 1 0 0 21" fill="none" stroke="#D9A05B" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="46.5" cy="32" r="3.6" fill="#B8532B"/>
+  </symbol>
+</svg>
+
+<header class="site-head">
+  <div class="wrap site-head__in">
+    <a class="brand" href="#main" aria-label="Salon Cazen, kembali ke atas">
+      <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#mark"/></svg>
+      <span class="brand__lockup"><span class="brand__name">Salon Cazen</span><span class="brand__sub">Hair · Semarang</span></span>
+    </a>
+    <nav class="nav" aria-label="Navigasi utama">
+      <a href="#layanan">Layanan</a>
+      <a href="#hasil">Hasil</a>
+      <a href="#kontak">Kontak</a>
+      <a class="nav__cta" href="#kontak">Buat janji</a>
+    </nav>
+    <button class="menu-btn" id="menu-open" type="button" aria-haspopup="dialog" aria-controls="mobile-menu" aria-expanded="false">Menu</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero__grid">
+      <div class="hero__copy">
+        <p class="kicker">Hair salon di Semarang</p>
+        <h1 id="hero-title">Warna dan potongan yang <em>dibuat teliti.</em></h1>
+        <p class="hero__lead">Salon Cazen adalah hair salon di Jl. Gajah Raya, Semarang. Fokus pada colouring dan cutting, dari highlight dan balayage sampai layer, butterfly cut, dan wolf cut.</p>
+        <div class="hero__actions">
+          <a class="btn btn--ink" href="#kontak">Buat janji temu</a>
+          <a class="btn btn--line" href="#hasil">Lihat hasil</a>
+        </div>
+        <ul class="hero__facts">
+          <li><strong>Lokasi</strong><span>Jl. Gajah Raya, Semarang</span></li>
+          <li><strong>Appointment</strong><span><a href="tel:+6281225953010">0812-2595-3010</a></span></li>
+          <li><strong>Instagram</strong><span><a href="https://www.instagram.com/salon_cazen/" target="_blank" rel="noopener">@salon_cazen</a></span></li>
+        </ul>
+      </div>
+      <div class="hero__media">
+        <figure class="hero__figure">
+          <img src="assets/hero.webp" width="880" height="1100" alt="Potret klien dengan rambut panjang bergelombang berwarna cokelat dan highlight copper" fetchpriority="high" decoding="async">
+          <figcaption class="hero__plate">
+            <span class="hero__plate-kicker">Arsip @salon_cazen</span>
+            <span class="hero__plate-title">Highlight copper</span>
+          </figcaption>
+        </figure>
+        <div class="hero__tones" aria-hidden="true">
+          <i style="background:#231813"></i><i style="background:#4A2F22"></i><i style="background:#8B5A3A"></i><i style="background:#C07A44"></i><i style="background:#E0B07C"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <ul class="ticker__list">
+        <li>Balayage</li><li>Highlight</li><li>Ash brown</li><li>Copper caramel</li><li>Layer</li><li>Butterfly cut</li><li>Wolf cut</li><li>Restorasi warna</li>
+      </ul>
+      <ul class="ticker__list">
+        <li>Balayage</li><li>Highlight</li><li>Ash brown</li><li>Copper caramel</li><li>Layer</li><li>Butterfly cut</li><li>Wolf cut</li><li>Restorasi warna</li>
+      </ul>
+    </div>
+  </div>
+
+  <section class="layanan" id="layanan" aria-labelledby="layanan-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="kicker">Layanan</p>
+          <h2 id="layanan-title">Yang bisa dikerjakan di <em>kursi salon.</em></h2>
+        </div>
+        <p class="sec-head__note">Layanan di bawah dirangkum dari bio dan caption Instagram publik <a href="https://www.instagram.com/salon_cazen/" target="_blank" rel="noopener">@salon_cazen</a>. Harga tidak dicantumkan di demo ini; tanyakan langsung ke salon.</p>
+      </div>
+
+      <div class="svc-list">
+        <article class="svc" aria-labelledby="svc-colour">
+          <figure class="svc__media">
+            <img src="assets/colour-layer.webp" width="800" height="1000" loading="lazy" decoding="async" alt="Rambut cokelat dengan potongan layer dan highlight copper caramel, difoto dari belakang">
+            <figcaption class="svc__cap">Layer dengan highlight copper caramel · arsip @salon_cazen</figcaption>
+          </figure>
+          <div class="svc__body">
+            <span class="svc__num" aria-hidden="true">01</span>
+            <h3 id="svc-colour">Colouring</h3>
+            <p>Highlight dan balayage, pewarnaan ash brown atau copper caramel, sampai restorasi warna. Lihat referensi warna di galeri atau Instagram, lalu diskusikan hasil yang memungkinkan untuk rambutmu saat konsultasi di salon.</p>
+            <ul class="chips" aria-label="Pilihan colouring">
+              <li>Highlight</li><li>Balayage</li><li>Ash brown</li><li>Copper caramel</li><li>Restorasi warna</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="svc svc--flip" aria-labelledby="svc-cut">
+          <figure class="svc__media">
+            <img src="assets/cut-shape.webp" width="640" height="800" loading="lazy" decoding="async" alt="Rambut sebahu berwarna ash brown dengan potongan layer dan highlight, difoto dari belakang">
+            <figcaption class="svc__cap">Cut and highlight dengan butterfly cut dan wolf cut · arsip @salon_cazen</figcaption>
+          </figure>
+          <div class="svc__body">
+            <span class="svc__num" aria-hidden="true">02</span>
+            <h3 id="svc-cut">Cutting</h3>
+            <p>Potongan layer, butterfly cut, dan wolf cut. Warna dan potongan juga bisa dikerjakan bersamaan, seperti hasil cut and highlight di galeri.</p>
+            <ul class="chips" aria-label="Pilihan cutting">
+              <li>Layer</li><li>Butterfly cut</li><li>Wolf cut</li><li>Cut and highlight</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote" aria-labelledby="quote-title">
+    <div class="wrap quote__grid">
+      <div>
+        <p class="kicker">Dari bio Instagram</p>
+        <blockquote class="quote__text" id="quote-title">Special colouring and cutting.</blockquote>
+        <p class="quote__src">Bio publik <a href="https://www.instagram.com/salon_cazen/" target="_blank" rel="noopener">@salon_cazen</a></p>
+      </div>
+      <div class="quote__side">
+        <p>Dua keahlian itu yang ditonjolkan Salon Cazen: warna dan potongan rambut. Unggahan publiknya menampilkan highlight, balayage, pewarnaan ash brown dan copper caramel, restorasi warna, sampai potongan layer dan wolf cut.</p>
+        <div class="tones" aria-hidden="true">
+          <div class="tone"><i style="background:#1F1613"></i><span>Hitam</span></div>
+          <div class="tone"><i style="background:#4A2F22"></i><span>Cokelat</span></div>
+          <div class="tone"><i style="background:#8B5A3A"></i><span>Ash brown</span></div>
+          <div class="tone"><i style="background:#C07A44"></i><span>Copper</span></div>
+          <div class="tone"><i style="background:#E2B27C"></i><span>Honey</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="hasil" id="hasil" aria-labelledby="hasil-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="kicker">Hasil</p>
+          <h2 id="hasil-title">Dari arsip <em>@salon_cazen.</em></h2>
+        </div>
+        <p class="sec-head__note">Semua foto di halaman ini berasal dari arsip Instagram publik <a href="https://www.instagram.com/salon_cazen/" target="_blank" rel="noopener">@salon_cazen</a>, dengan keterangan yang disusun dari caption unggahan dan deskripsi foto. Klik foto untuk memperbesar.</p>
+      </div>
+
+      <div class="masonry" id="gallery">
+        <button class="tile gal-btn" type="button" data-full="assets/restorasi-ash.webp" data-caption="Ash brown restorasi total look. Rambut panjang bergelombang berwarna ash brown, difoto dari belakang." aria-label="Perbesar foto: Ash brown restorasi total look">
+          <span class="tile__frame"><img src="assets/restorasi-ash.webp" width="576" height="768" loading="lazy" decoding="async" alt="Rambut panjang bergelombang berwarna ash brown, difoto dari belakang"><span class="tile__tag">Colouring</span></span>
+          <span class="tile__title">Ash brown restorasi total look</span>
+        </button>
+        <button class="tile gal-btn" type="button" data-full="assets/copper-closeup.webp" data-caption="Tampak dekat helai rambut dengan garis warna copper di atas dasar cokelat." aria-label="Perbesar foto: Garis warna copper">
+          <span class="tile__frame"><img src="assets/copper-closeup.webp" width="720" height="720" loading="lazy" decoding="async" alt="Tampak dekat helai rambut cokelat dengan garis highlight copper"><span class="tile__tag">Detail warna</span></span>
+          <span class="tile__title">Garis warna copper</span>
+        </button>
+        <button class="tile gal-btn" type="button" data-full="assets/restorasi-highlight.webp" data-caption="Restorasi warna dengan highlight dan balayage di rambut gelap." aria-label="Perbesar foto: Restorasi warna dengan highlight">
+          <span class="tile__frame"><img src="assets/restorasi-highlight.webp" width="720" height="720" loading="lazy" decoding="async" alt="Rambut gelap dengan highlight halus, dipegang tangan"><span class="tile__tag">Colouring</span></span>
+          <span class="tile__title">Restorasi warna dengan highlight</span>
+        </button>
+        <button class="tile gal-btn" type="button" data-full="assets/full-layer.webp" data-caption="Potongan full layer pada rambut panjang lurus berwarna cokelat kemerahan." aria-label="Perbesar foto: Full layer">
+          <span class="tile__frame"><img src="assets/full-layer.webp" width="760" height="950" loading="lazy" decoding="async" alt="Rambut panjang lurus berwarna cokelat kemerahan dengan potongan layer, difoto dari belakang"><span class="tile__tag">Cutting</span></span>
+          <span class="tile__title">Full layer</span>
+        </button>
+        <button class="tile gal-btn" type="button" data-full="assets/soft-waves.webp" data-caption="Rambut panjang bergelombang dengan poni tipis dan warna cokelat lembut." aria-label="Perbesar foto: Rambut bergelombang lembut">
+          <span class="tile__frame"><img src="assets/soft-waves.webp" width="720" height="720" loading="lazy" decoding="async" alt="Potret rambut panjang bergelombang dengan poni tipis"><span class="tile__tag">Potret</span></span>
+          <span class="tile__title">Rambut bergelombang lembut</span>
+        </button>
+        <button class="tile gal-btn" type="button" data-full="assets/ash-highlight.webp" data-caption="Rambut lurus panjang dengan highlight ash brown." aria-label="Perbesar foto: Highlight di rambut lurus">
+          <span class="tile__frame"><img src="assets/ash-highlight.webp" width="760" height="950" loading="lazy" decoding="async" alt="Rambut lurus panjang dengan highlight ash brown, difoto dari belakang"><span class="tile__tag">Highlight</span></span>
+          <span class="tile__title">Highlight di rambut lurus</span>
+        </button>
+        <button class="tile gal-btn" type="button" data-full="assets/highlight-tipis.webp" data-caption="Rambut gelap lurus dengan highlight tipis berwarna cokelat." aria-label="Perbesar foto: Highlight tipis di rambut gelap">
+          <span class="tile__frame"><img src="assets/highlight-tipis.webp" width="720" height="720" loading="lazy" decoding="async" alt="Rambut gelap lurus dengan highlight tipis berwarna cokelat, difoto dari belakang"><span class="tile__tag">Highlight</span></span>
+          <span class="tile__title">Highlight tipis di rambut gelap</span>
+        </button>
+        <button class="tile gal-btn" type="button" data-full="assets/dark-straight.webp" data-caption="Rambut gelap lurus dan tebal, difoto dari belakang." aria-label="Perbesar foto: Rambut gelap lurus">
+          <span class="tile__frame"><img src="assets/dark-straight.webp" width="720" height="720" loading="lazy" decoding="async" alt="Rambut gelap lurus dan tebal, difoto dari belakang"><span class="tile__tag">Potret</span></span>
+          <span class="tile__title">Rambut gelap lurus</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="kontak" id="kontak" aria-labelledby="kontak-title">
+    <div class="wrap kontak__grid">
+      <div>
+        <p class="kicker kicker--dark">Kontak dan janji temu</p>
+        <h2 id="kontak-title">Siap ganti warna atau <em>potongan?</em></h2>
+        <p class="kontak__lead">Appointment dilakukan lewat telepon atau email. Sebutkan layanan yang kamu mau, tanggal, dan perkiraan jam kedatangan, lalu tunggu konfirmasi jadwal dari salon.</p>
+        <ol class="steps">
+          <li><span aria-hidden="true">01</span><p>Pilih layanan dan simpan referensi dari galeri atau Instagram.</p></li>
+          <li><span aria-hidden="true">02</span><p>Telepon atau email salon dengan layanan, tanggal, dan waktu favoritmu.</p></li>
+          <li><span aria-hidden="true">03</span><p>Datang ke Jl. Gajah Raya, Semarang sesuai jadwal yang dikonfirmasi.</p></li>
+        </ol>
+        <dl class="contact-list">
+          <div><dt>Telepon / appointment</dt><dd><a href="tel:+6281225953010">0812-2595-3010</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:saloncazen@gmail.com">saloncazen@gmail.com</a></dd></div>
+          <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/salon_cazen/" target="_blank" rel="noopener">@salon_cazen</a></dd></div>
+          <div><dt>Alamat</dt><dd>Jl. Gajah Raya, Semarang</dd></div>
+        </dl>
+      </div>
+
+      <form class="form" id="inquiry">
+        <h3>Siapkan pesan janji temu</h3>
+        <p class="form__sub">Isi data singkat, lalu draft email ke Salon Cazen akan disiapkan di aplikasi emailmu.</p>
+        <div class="field">
+          <label for="f-name">Nama</label>
+          <input id="f-name" name="nama" type="text" autocomplete="name" placeholder="Nama kamu" required>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="f-service">Layanan</label>
+            <select id="f-service" name="layanan">
+              <option>Colouring</option>
+              <option>Cutting</option>
+              <option>Colouring dan cutting</option>
+              <option>Konsultasi dulu</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-date">Tanggal (opsional)</label>
+            <input id="f-date" name="tanggal" type="date">
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="f-time">Waktu favorit</label>
+            <select id="f-time" name="waktu">
+              <option>Belum ditentukan</option>
+              <option>Pagi</option>
+              <option>Siang</option>
+              <option>Sore</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-contact">Kontak balasan (opsional)</label>
+            <input id="f-contact" name="kontak" type="text" placeholder="Nomor HP atau Instagram">
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-note">Catatan (opsional)</label>
+          <textarea id="f-note" name="catatan" placeholder="Contoh: rambut panjang sebahu, mau tanya highlight ash brown."></textarea>
+        </div>
+        <button class="btn btn--ink btn--full" type="submit">Siapkan draft email</button>
+        <p class="form__help">Belum ada pesan yang terkirim dari halaman ini. Pesan baru terkirim setelah kamu menekan tombol kirim di aplikasi emailmu, atau hubungi salon langsung lewat telepon.</p>
+        <div class="status" id="form-status" role="status" aria-live="polite" hidden>
+          <p id="status-text"></p>
+          <div class="status__actions">
+            <button class="linkbtn" type="button" id="copy-msg">Salin pesan</button>
+            <a class="linkbtn" id="reopen-mail" href="mailto:saloncazen@gmail.com">Buka ulang email</a>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot__top">
+      <a class="foot-brand" href="#main" aria-label="Salon Cazen, kembali ke atas">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><use href="#mark"/></svg>
+        <span>Salon Cazen</span>
+      </a>
+      <nav class="foot-nav" aria-label="Navigasi footer">
+        <a href="#layanan">Layanan</a>
+        <a href="#hasil">Hasil</a>
+        <a href="#kontak">Kontak</a>
+        <a href="https://www.instagram.com/salon_cazen/" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+    </div>
+    <p class="foot__disclaimer">Demo konsep, bukan situs resmi Salon Cazen.</p>
+    <div class="foot__legal">
+      <p>Halaman ini dibuat oleh Kresna Studio sebagai contoh konsep website. Nama salon, alamat, kontak, layanan, dan foto diambil dari profil serta arsip Instagram publik @salon_cazen pada 28 Desember 2026.</p>
+      <p>Harga, jam buka, dan testimoni tidak dicantumkan karena tidak tersedia di sumber publik yang kami baca. Form di halaman ini hanya menyiapkan draft email di perangkatmu dan tidak mengirim data ke mana pun.</p>
+    </div>
+    <p class="foot__copy">&copy; 2026 Kresna Studio · Demo konsep</p>
+  </div>
+</footer>
+
+<dialog class="mobile-menu" id="mobile-menu" aria-label="Menu utama">
+  <div class="mm-top">
+    <span class="mm-brand"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#mark"/></svg>Salon Cazen</span>
+    <button class="mm-close" type="button" data-close-menu>Tutup</button>
+  </div>
+  <nav class="mm-nav" aria-label="Navigasi mobile">
+    <a href="#layanan"><span aria-hidden="true">01</span>Layanan</a>
+    <a href="#hasil"><span aria-hidden="true">02</span>Hasil</a>
+    <a href="#kontak"><span aria-hidden="true">03</span>Kontak</a>
+  </nav>
+  <div class="mm-foot">
+    <p>Hair salon di Jl. Gajah Raya, Semarang. Appointment 0812-2595-3010.</p>
+    <a href="mailto:saloncazen@gmail.com">saloncazen@gmail.com</a>
+    <a class="mm-cta" href="#kontak">Buat janji temu</a>
+  </div>
+</dialog>
+
+<dialog class="lightbox" id="lightbox" aria-label="Foto dari arsip Instagram Salon Cazen">
+  <div class="lb__inner">
+    <div class="lb__bar">
+      <span class="lb__count" id="lb-count" aria-hidden="true"></span>
+      <button class="lb__close" type="button" id="lb-close">Tutup</button>
+    </div>
+    <figure class="lb__figure">
+      <img id="lb-img" alt="">
+      <figcaption class="lb__cap"><span id="lb-cap"></span><span class="lb__src">Arsip Instagram @salon_cazen</span></figcaption>
+    </figure>
+    <div class="lb__nav">
+      <button class="lb__btn" type="button" id="lb-prev" aria-label="Foto sebelumnya">Sebelumnya</button>
+      <button class="lb__btn" type="button" id="lb-next" aria-label="Foto berikutnya">Berikutnya</button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var doc=document;
+
+  /* mobile menu */
+  var menu=doc.getElementById('mobile-menu'),openBtn=doc.getElementById('menu-open');
+  function closeMenu(){ if(menu.open){ menu.close(); } }
+  openBtn.addEventListener('click',function(){
+    if(menu.showModal){ menu.showModal(); } else { menu.setAttribute('open',''); }
+    openBtn.setAttribute('aria-expanded','true');
+  });
+  menu.querySelector('[data-close-menu]').addEventListener('click',closeMenu);
+  menu.querySelectorAll('a').forEach(function(a){ a.addEventListener('click',closeMenu); });
+  menu.addEventListener('close',function(){ openBtn.setAttribute('aria-expanded','false'); });
+
+  /* lightbox gallery */
+  var tiles=Array.prototype.slice.call(doc.querySelectorAll('.tile'));
+  var lb=doc.getElementById('lightbox'),lbImg=doc.getElementById('lb-img'),lbCap=doc.getElementById('lb-cap'),lbCount=doc.getElementById('lb-count');
+  var cur=0;
+  function show(i){
+    cur=(i+tiles.length)%tiles.length;
+    var t=tiles[cur],im=t.querySelector('img');
+    lbImg.src=t.getAttribute('data-full');
+    lbImg.alt=im?im.alt:'';
+    lbCap.textContent=t.getAttribute('data-caption')||'';
+    lbCount.textContent=(cur+1)+' / '+tiles.length;
+  }
+  function closeLb(){ if(lb.open){ lb.close(); } }
+  tiles.forEach(function(t,i){
+    t.addEventListener('click',function(){
+      show(i);
+      if(lb.showModal){ lb.showModal(); } else { lb.setAttribute('open',''); }
+      doc.documentElement.classList.add('lb-open');
+    });
+  });
+  doc.getElementById('lb-close').addEventListener('click',closeLb);
+  doc.getElementById('lb-prev').addEventListener('click',function(){ show(cur-1); });
+  doc.getElementById('lb-next').addEventListener('click',function(){ show(cur+1); });
+  lb.addEventListener('click',function(e){ if(e.target===lb){ closeLb(); } });
+  lb.addEventListener('keydown',function(e){
+    if(e.key==='ArrowLeft'){ e.preventDefault(); show(cur-1); }
+    else if(e.key==='ArrowRight'){ e.preventDefault(); show(cur+1); }
+  });
+  lb.addEventListener('close',function(){ doc.documentElement.classList.remove('lb-open'); lbImg.removeAttribute('src'); });
+
+  /* draft email form: prepares a mailto, never sends by itself */
+  var form=doc.getElementById('inquiry'),status=doc.getElementById('form-status'),statusText=doc.getElementById('status-text'),reopen=doc.getElementById('reopen-mail'),copyBtn=doc.getElementById('copy-msg'),lastBody='';
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!form.checkValidity()){ form.reportValidity(); return; }
+    var name=doc.getElementById('f-name').value.trim();
+    var service=doc.getElementById('f-service').value;
+    var dateVal=doc.getElementById('f-date').value,dateText='belum ditentukan';
+    if(dateVal){ var d=new Date(dateVal+'T00:00:00'); if(!isNaN(d.getTime())){ dateText=new Intl.DateTimeFormat('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(d); } }
+    var time=doc.getElementById('f-time').value;
+    var contact=doc.getElementById('f-contact').value.trim()||'-';
+    var note=doc.getElementById('f-note').value.trim()||'-';
+    var subject='Janji temu Salon Cazen: '+name+', '+service;
+    lastBody='Halo Salon Cazen,\n\nSaya '+name+'. Saya ingin membuat janji temu.\n\nLayanan: '+service+'\nTanggal: '+dateText+'\nWaktu favorit: '+time+'\nKontak balasan: '+contact+'\nCatatan: '+note+'\n\nTerima kasih.';
+    var mailto='mailto:saloncazen@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lastBody);
+    reopen.href=mailto;
+    statusText.textContent='Draft email ke saloncazen@gmail.com sudah disiapkan. Kalau aplikasi emailmu tidak terbuka otomatis, salin pesan di bawah lalu kirim lewat email atau telepon 0812-2595-3010.';
+    status.hidden=false;
+    window.location.href=mailto;
+  });
+  copyBtn.addEventListener('click',function(){
+    if(!lastBody){ return; }
+    function done(ok){ copyBtn.textContent=ok?'Pesan tersalin':'Tidak bisa menyalin, pilih manual'; setTimeout(function(){ copyBtn.textContent='Salin pesan'; },2400); }
+    function fallback(){
+      var ta=doc.createElement('textarea'); ta.value=lastBody; ta.setAttribute('readonly',''); ta.style.position='fixed'; ta.style.top='-1000px';
+      doc.body.appendChild(ta); ta.select(); var ok=false; try{ ok=doc.execCommand('copy'); }catch(err){ ok=false; }
+      doc.body.removeChild(ta); done(ok);
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(lastBody).then(function(){ done(true); },fallback); } else { fallback(); }
+  });
+})();
+</script>
+</body>
+</html>
